@@ -1,4 +1,4 @@
-Use the `make check` target to run common_test. The load suite will produce something like this:
+Use the `make check` target to run common_test. The load suite will produce a graph which looks something like this:
 
 ![load test graph](https://raw.githubusercontent.com/vances/ephemeral_trees/master/test/ephemeral_trees_load_SUITE_data/example-graph.png)
 
